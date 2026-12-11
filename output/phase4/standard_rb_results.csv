@@ -1,0 +1,4 @@
+name,experiment,components,value,quality,backend,run_time,chisq
+alpha,StandardRB,"[<Qubit(Q0)>, <Qubit(Q1)>]",0.9815+/-0.0015,good,aer_simulator,,0.10768705505755036
+EPC,StandardRB,"[<Qubit(Q0)>, <Qubit(Q1)>]",0.0139+/-0.0011,good,aer_simulator,,0.10768705505755036
+EPG_cx,StandardRB,"[<Qubit(Q0)>, <Qubit(Q1)>]",0.0092+/-0.0008,good,aer_simulator,,0.10768705505755036

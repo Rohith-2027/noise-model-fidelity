@@ -1,0 +1,4 @@
+name,experiment,components,value,quality,backend,run_time,chisq,EPC_systematic_err,EPC_systematic_bounds
+alpha,InterleavedRB,"[<Qubit(Q0)>, <Qubit(Q1)>]",0.9822+/-0.0007,good,aer_simulator,,0.4019926864880118,,
+alpha_c,InterleavedRB,"[<Qubit(Q0)>, <Qubit(Q1)>]",0.9902+/-0.0006,good,aer_simulator,,0.4019926864880118,,
+EPC,InterleavedRB,"[<Qubit(Q0)>, <Qubit(Q1)>]",0.0073+/-0.0004,good,aer_simulator,,0.4019926864880118,0.019363425708014775,"[0, 0.02671331990559722]"

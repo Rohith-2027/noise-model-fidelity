@@ -1,0 +1,4 @@
+parameter,calibrated_value
+RB_CX_depolarising,0.025219422960538623
+Thermal_duration_scale,1.5985642851165067
+Reference_CX_depolarising,0.0098

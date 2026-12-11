@@ -1,0 +1,74 @@
+# ----------------------------
+# Virtual environments
+# ----------------------------
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ----------------------------
+# Python bytecode / caches
+# ----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.coverage
+.coverage.*
+htmlcov/
+*.cover
+
+# ----------------------------
+# Packaging / build artefacts
+# ----------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ----------------------------
+# Notebook / IDE / OS files
+# ----------------------------
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ----------------------------
+# Environment & secret files
+# ----------------------------
+.env
+.env.*
+*.env
+secrets.*
+credentials.*
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# ----------------------------
+# Logs & temporary files
+# ----------------------------
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+~$*.docx
+
+# ----------------------------
+# NOTE
+# ----------------------------
+# Experimental results are intentionally version-controlled:
+#   output/**/*.csv, output/**/*.png, output/**/*.pkl
+# Do NOT add global *.csv / *.png / *.pkl ignores here.

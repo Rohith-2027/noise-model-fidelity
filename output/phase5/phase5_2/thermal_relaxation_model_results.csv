@@ -1,0 +1,2 @@
+T1_ns,T2_ns,H_duration_ns,CX_duration_ns,state_fidelity,state_infidelity,shots,measurement_counts
+50000,70000,100,500,0.9872885308255781,0.012711469174421897,4096,"{'11': 2036, '00': 2025, '01': 19, '10': 16}"
